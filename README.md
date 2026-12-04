@@ -28,7 +28,7 @@ The objective is to understand customer acquisition, product performance, sales 
 
 ## Project Structure
 - data – Dataset files
-- SQL – SQL scripts
+- sql – SQL scripts
 - visualizations – Charts and dashboards
 - reports – Business findings and recommendations
 
